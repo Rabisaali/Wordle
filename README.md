@@ -28,10 +28,12 @@ Wordle is a word-guessing game in which the player has to identify a randomly se
 ```text
 Wordle/
 ├── Wordle/
-│   ├── wordle.asm       # Main Assembly source code
-│   └── Words.txt        # External word bank
-├── Wordle.slnx          # Visual Studio solution file
-└── README.md            # Project documentation
+│   ├── Wordle.asm             # Main Assembly source code
+│   ├── Wordle.vcxproj         # Visual Studio project file
+│   ├── Wordle.vcxproj.filters # Visual Studio solution folder filters
+│   └── Words.txt              # External word bank
+├── Wordle.slnx                # Visual Studio solution file
+└── README.md                  # Project documentation
 ```
 
 ## Requirements
